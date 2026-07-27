@@ -78,7 +78,7 @@ function App() {
             <div className="proj_texto">
                 <p>
                   <strong>Desenvolvedor de Jogos</strong> <br />
-                  Uma demonstração de um projeto de jogo desenvolvido utilizando a linguagem de programação Lua, na plataforma Roblox.
+                  Uma demonstração de um projeto de jogo desenvolvido utilizando a linguagem de programação Lua, na plataforma Roblox Studio.
                 </p>
               </div>  
           </button>
