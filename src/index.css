@@ -1,0 +1,226 @@
+:root {
+    --cor-fundo: #000000;
+    --cor-titulo: #00ffea;
+    --cor-secundaria: #00FF66;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    color: aliceblue;
+}
+
+body {
+    font-family: "Inter", sans-serif;;
+    background-color: var(--cor-fundo);
+    font-weight: 700;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+    color: var(--cor-titulo);
+    transition: color .5s ease;
+}
+
+h1, h2, h3 {
+    cursor: context-menu;
+}
+
+h1:hover {
+    color: var(--cor-secundaria);
+}
+
+h2 {
+    font-size: 20px;
+    color: white;
+}
+
+#pllx_fundo {
+    background-image: 
+    linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%), 
+    url('./assets/motherboard_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.photo {
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pedro.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 100px;
+    transition: all 3s ease-in-out;
+    animation: pulsarLuz 3s ease-in-out infinite;
+}
+
+@keyframes pulsarLuz {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.8);
+  }
+}
+
+.caract {
+    color: var(--cor-titulo);
+    border: 1px solid var(--cor-titulo);
+    padding: 5px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    transition: all 0.5s ease;
+}
+
+.caract:hover {
+    color: var(--cor-secundaria);
+    border: 1px solid var(--cor-secundaria);
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#hold_bot {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    gap: 12px;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#bloco_titulo {
+    margin: 10px;
+}
+
+#bloco_texto {
+    margin: 10px;
+    white-space: pre-line;
+}
+
+#bloco_titulo::before {
+    content: "> ";
+    margin-left: 4px;
+    animation: blink 1.3s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {opacity: 0;}
+}
+
+.bloco_container {
+    background-color: rgba(77, 81, 78, 0.248);
+    width: 70%;
+    height: 50vh;
+    border-radius: 20px;
+    padding: 20px;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 
+    0 0 10px 1px rgba(0, 240, 255, 0.7), 
+    0 0 30px 5px rgba(0, 240, 255, 0.5),
+    0 0 70px 15px rgba(0, 240, 255, 0.3);
+}
+
+#proj_lista {
+    width: 100%;
+    height: 100%;
+    gap: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.proj_container {
+    padding: 0;
+    width: 70%;
+    height: 40%;
+    box-shadow: none;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.proj_container:hover {
+    box-shadow: 
+    0 0 10px 1px rgba(0, 240, 255, 0.7), 
+    0 0 30px 5px rgba(0, 240, 255, 0.5),
+    0 0 70px 15px rgba(0, 240, 255, 0.3);
+    cursor: pointer;
+}
+
+.proj_texto {
+    width: 100%;
+    height: 0;
+    bottom: 0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 1s ease-in-out;
+    position: absolute;
+}
+
+.proj_texto p {
+    line-height: 1.5;
+    width: 80%;
+    height: 90%;
+    text-align: center;
+}
+
+
+.proj_container:hover .proj_texto {
+    height: 100%;
+    background-color: #000000;
+}
+
+#flecha-azul {
+    background-image: url(assets/flecha-azul.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#roblox_game {
+    background-image: url(assets/roblox.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+@media (min-width: 1024px) {
+    .bloco_container {
+        width: 40%;
+    }
+
+    .proj_container {
+        width: 20%;
+        height: 40%;
+    }
+
+    #proj_lista {
+        gap: 50px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+}
